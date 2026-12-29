@@ -31,11 +31,10 @@ Badges only cover languages that show up in my public repos.
 
 ## How I work
 
-I build on a phone (Termux) and a laptop — Android Studio is too heavy for my laptop, so Flutter is my mobile stack. I decide the architecture and direct AI coding agents to implement it. I'm also a student on an e-government course.
+I build on a phone using a remote app to use my laptop on phone and a laptop — Android Studio is too heavy for my laptop, so Flutter is my mobile stack. I decide the architecture and direct AI coding agents to implement it. I'm also a student on an e-government course.
 
 ## Get in touch
-- dronerinventer@gmail.com
-- +254758469912 [Whatsapp % Phone]
+
 - [GitHub: Error-code22](https://github.com/Error-code22)
-- [✉️ dronerinventer@gmail.com](mailto:dronerinventer@gmail.com)
-- [📱 +254758469912 (WhatsApp / Phone)](https://wa.me/254758469912)
+- [dronerinventer@gmail.com](mailto:dronerinventer@gmail.com)
+- [+254758469912 (WhatsApp / Phone)](https://wa.me/254758469912)
