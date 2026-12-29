@@ -37,5 +37,5 @@ I build on a phone (Termux) and a laptop — Android Studio is too heavy for my 
 - dronerinventer@gmail.com
 - +254758469912 [Whatsapp % Phone]
 - [GitHub: Error-code22](https://github.com/Error-code22)
-
-<!-- TODO: add email or other contact link here -->
+- [✉️ dronerinventer@gmail.com](mailto:dronerinventer@gmail.com)
+- [📱 +254758469912 (WhatsApp / Phone)](https://wa.me/254758469912)
