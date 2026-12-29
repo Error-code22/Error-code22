@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Inventer 👋</h1>
+<h1 align="center">Hi, I'm Inventer </h1>
 <p align="center">Self-taught solo developer in Kenya building mobile, web and backend tools.</p>
 
 ## What I build
