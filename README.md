@@ -34,7 +34,8 @@ Badges only cover languages that show up in my public repos.
 I build on a phone (Termux) and a laptop — Android Studio is too heavy for my laptop, so Flutter is my mobile stack. I decide the architecture and direct AI coding agents to implement it. I'm also a student on an e-government course.
 
 ## Get in touch
-
+- dronerinventer@gmail.com
+- +254 758469912 [Whatsapp % Phone]
 - [GitHub: Error-code22](https://github.com/Error-code22)
 
 <!-- TODO: add email or other contact link here -->
